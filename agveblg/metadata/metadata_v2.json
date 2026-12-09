@@ -1,0 +1,18 @@
+{
+    "compatible_devices": [
+        "windows",
+        "linux"
+    ],
+    "created_at": "2026-11-27T20:23:19.679402+00:00",
+    "expires_at": "2026-12-27T20:23:19.679402+00:00",
+    "federated_round": 10,
+    "file_size": 152,
+    "format": "ONNX",
+    "hash_algorithm": "SHA-256",
+    "key_id": "9c94d1ba7b13499c26b686772bab532e3dd83605232be2e2e46cd2f4823cf65d",
+    "model_file": "model.onnx",
+    "model_name": "global_model",
+    "sha256": "60cc50a7cca4651556c1d40741353ca2cec04aa377853a03781216b8353d7007",
+    "signature_algorithm": "Ed25519",
+    "version": 2
+}

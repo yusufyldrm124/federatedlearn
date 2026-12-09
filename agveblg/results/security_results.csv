@@ -1,0 +1,12 @@
+﻿scenario;expected;observed;before_version;after_version;model_preserved;active_model_output;passed;detail
+normal_update;accepted;accepted;1;3;False;[30.0];True;Model kurulumu tamamlandi.
+model_manipulation;rejected;rejected;1;1;True;[10.0];True;SHA-256 butunluk kontrolu basarisiz.
+metadata_tampering;rejected;rejected;1;1;True;[10.0];True;Dijital imza gecersiz.
+signature_forgery;rejected;rejected;1;1;True;[10.0];True;Dijital imza gecersiz.
+rollback_attack;rejected;rejected;3;3;True;[30.0];True;Anti-Rollback: v2 surumu v3 surumunden eski.
+expired_package;rejected;rejected;1;1;True;[10.0];True;Paketin gecerlilik suresi dolmus.
+wrong_public_key;rejected;rejected;1;1;True;[10.0];True;Dijital imza gecersiz.
+zip_slip;rejected;rejected;1;1;True;[10.0];True;Gecersiz ZIP icerigi.
+zip_bomb;rejected;rejected;1;1;True;[10.0];True;Dosya boyut siniri asildi: metadata.json
+interrupted_update;failed;failed;1;1;True;[10.0];True;Simulated update failure
+unauthorized_rollout;blocked;blocked;1;1;True;[10.0];True;"Allowed=200; Denied=403; Legacy=403"

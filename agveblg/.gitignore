@@ -1,0 +1,22 @@
+# Python sanal ortami
+.venv/
+
+# Python gecici dosyalari
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ozel anahtarlar
+keys/private_key.pem
+
+# IDE dosyalari
+.idea/
+
+# Ortam degiskenleri
+.env
+
+# Istemci calisma dosyalari
+client_state/
+downloads/
+logs/*.db
+logs/*.db-*

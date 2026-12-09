@@ -1,0 +1,28 @@
+{
+    "timestamp": "2026-11-28T21:04:10.621309+00:00",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "python": "3.12.10",
+    "logical_cpu_count": 12,
+    "system_ram_gib": 31.72704315185547,
+    "packages": {
+        "onnx": "1.23.2",
+        "onnxruntime": "1.32.0",
+        "numpy": "2.5.5",
+        "cryptography": "50.0.2",
+        "fastapi": "0.165.0",
+        "uvicorn": "0.54.0",
+        "requests": "2.34.2",
+        "psutil": "7.2.2"
+    },
+    "target_sizes_mib": [
+        1,
+        10
+    ],
+    "repeats": 2,
+    "warmup": true,
+    "network": "Localhost HTTP",
+    "execution_provider": "CPUExecutionProvider",
+    "rss_sample_interval_ms": 10,
+    "payload_seed": "42 + target_size_mib"
+}
